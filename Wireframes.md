@@ -1,20 +1,20 @@
 # Sign Up Page
-![signup](https://github.com/bson18/Hat-Trick/assets/125405173/814edabf-a73b-4c83-8718-bf525d63bc4b)
+![signup](https://github.com/bson18/Hat-Trick/assets/125405173/c69f8ff9-d953-4b88-aa04-48d2292e74bf)
 
 # Log In Page
-![login](https://github.com/bson18/Hat-Trick/assets/125405173/9837c2dc-a1a8-4b65-80d6-62338459e861)
+![login](https://github.com/bson18/Hat-Trick/assets/125405173/3ffd66be-ca8f-4686-8996-1d3de710f50d)
 
 # Top of home page
-![homepagetop](https://github.com/bson18/Hat-Trick/assets/125405173/4ced0a0d-538d-4478-9441-4b8c097d1072)
+![homepagetop](https://github.com/bson18/Hat-Trick/assets/125405173/0f922bc6-635e-4294-845f-12dcf136b5c4)
 
 # After scrolling down from top of home page
-![homepagebottom](https://github.com/bson18/Hat-Trick/assets/125405173/98c87d11-c9e3-4eb6-bbf2-f948642c06ef)
+![homepagebottom](https://github.com/bson18/Hat-Trick/assets/125405173/cd0d742e-7b1d-4adb-9a0e-71ca18c8a2c6)
 
 # Footer
-![footer](https://github.com/bson18/Hat-Trick/assets/125405173/26271952-3385-4b35-b87b-89b3f11a471f)
+![footer](https://github.com/bson18/Hat-Trick/assets/125405173/da48a981-7723-44ec-b784-415b01f07195)
 
 # Specific Post Top of Page
-![posttop](https://github.com/bson18/Hat-Trick/assets/125405173/1ef6b13e-7bba-40a8-96b9-c7be0fe3439c)
+![posttop](https://github.com/bson18/Hat-Trick/assets/125405173/b7396826-f88c-485f-86a6-574466714a3a)
 
 # Specific Post Bottom of Post/Comment area
-![postbottomcomment](https://github.com/bson18/Hat-Trick/assets/125405173/e5ed14d6-b481-4565-bf63-90c9ed4ea796)
+![postbottomcomment](https://github.com/bson18/Hat-Trick/assets/125405173/3ba71cf9-accb-42c4-b3ae-0ddcf0bd67f2)
