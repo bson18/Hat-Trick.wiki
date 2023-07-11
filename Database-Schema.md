@@ -1,4 +1,5 @@
-![Hat-Trick](https://github.com/bson18/Hat-Trick/assets/125405173/7c7aa614-87ff-4688-9fa7-4edc666da001)
+![Hat-Trick](https://github.com/bson18/Hat-Trick/assets/125405173/02195ec7-e410-4413-99ff-50c819569219)
+
 
 # Backend Routes
 
