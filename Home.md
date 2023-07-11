@@ -1,0 +1,1 @@
+Welcome to the Hat-Trick wiki! This is a clone of Goal.com
