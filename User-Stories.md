@@ -43,7 +43,7 @@
 ### Create Article
 
 * As a logged in user, I want to be able to write new articles.
-  * When I'm on the `/new-post` page:
+  * When I'm on the `/new` page:
     * I can write and submit a new article.
       * So that I can write news for this site.
 
